@@ -1,0 +1,183 @@
+:root {
+  --cor-navy: #1B2A4A;
+  --cor-navy-escuro: #142038;
+  --cor-verde: #22c55e;
+  --cor-vermelho: #ef4444;
+  --cor-azul: #3b82f6;
+  --cor-amarelo: #f59e0b;
+  --cor-fundo: #f1f5f9;
+}
+
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--cor-fundo);
+}
+
+
+
+.sidebar {
+  background-color: var(--cor-navy);
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 256px;
+  overflow-y: auto;
+  z-index: 40;
+}
+
+
+
+main {
+  margin-left: 256px;
+}
+
+
+
+
+.nav-item {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.nav-item-ativo {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+
+
+
+.btn-ajuda {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.btn-ajuda:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+
+
+.card-saldo {
+  background-color: var(--cor-navy);
+}
+
+
+
+
+.btn-detalhes {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-detalhes:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+
+
+.card-metrica {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.card-metrica:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+
+
+.icone-circulo {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.icone-verde    { background-color: #dcfce7; color: #16a34a; }
+.icone-vermelho { background-color: #fee2e2; color: #dc2626; }
+.icone-azul     { background-color: #dbeafe; color: #2563eb; }
+.icone-amarelo  { background-color: #fef9c3; color: #ca8a04; }
+.icone-roxo     { background-color: #f3e8ff; color: #9333ea; }
+
+
+
+
+.linha-transacao {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+
+
+
+.btn-ver-todas {
+  border: 1px solid #e2e8f0;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-ver-todas:hover {
+  background-color: #f8fafc;
+}
+
+
+
+
+.bottom-nav {
+  background-color: var(--cor-navy);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-mobile {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: color 0.2s;
+}
+
+.nav-mobile:hover,
+.nav-mobile.ativo {
+  color: #ffffff;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  main {
+    margin-left: 0;
+    padding-bottom: 5rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .card-saldo p.text-4xl {
+    font-size: 1.8rem;
+  }
+}

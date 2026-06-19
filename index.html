@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poupo Ganho - Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-slate-100">
+
+  <div class="flex min-h-screen">
+
+
+
+    <aside class="sidebar w-64 min-h-screen hidden md:flex flex-col">
+
+
+
+   <div class="p-6">
+        <img src="logo-poupo.png" alt="Poupô Ganho" class="h-20 rounded-xl" />
+      </div>
+
+
+
+      <nav class="flex-1 px-3">
+        <a href="#" class="nav-item nav-item-ativo flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Dashboard
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+         Transações
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Orçamento
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Investimentos
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Metas
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Relatórios
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Sugestões
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Amigo Poupô
+        </a>
+
+        <hr class="border-white/20 my-4" />
+
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Configurações
+        </a>
+        <a href="#" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl mb-1">
+           Conta
+        </a>
+      </nav>
+
+
+
+      <div class="p-4">
+        <button class="btn-ajuda w-full py-4 rounded-xl font-bold text-white">
+          Precisa de ajuda?
+        </button>
+      </div>
+
+    </aside>
+
+
+
+    <main class="flex-1 p-6 md:p-8">
+
+
+
+
+      <div class="mb-6">
+        <h1 class="text-2xl font-bold text-gray-800">Olá, Vitor!</h1>
+        <p class="text-gray-500 text-sm mt-1">Aqui está o resumo da sua vida financeira.</p>
+      </div>
+
+
+
+
+      <div class="card-saldo rounded-2xl p-6 mb-6" style="background-color: #1B2A4A;">
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+          <div>
+            <p class="text-white/70 text-sm mb-1">Saldo total</p>
+            <p class="text-white font-bold text-4xl mb-2">R$ 131.715,02</p>
+            <p class="text-green-400 text-sm"> 5,0% em relação ao mês anterior</p>
+          </div>
+          <button class="btn-detalhes self-start px-4 py-2 rounded-xl text-white text-sm">
+            Ver detalhes 
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+
+        <div class="card-metrica bg-white rounded-2xl p-5">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="icone-circulo icone-verde"><img src="flecha-cima.png"  /></div>
+            <span class="text-gray-500 text-sm">Receitas</span>
+          </div>
+          <p class="text-gray-800 font-bold text-xl">R$ 32.714,08</p>
+          <p class="text-green-500 text-xs mt-1"> 13,0% vs mês anterior</p>
+        </div>
+
+        <div class="card-metrica bg-white rounded-2xl p-5">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="icone-circulo icone-vermelho"><img src="flecha-baixo.png" /></div>
+            <span class="text-gray-500 text-sm">Despesas</span>
+          </div>
+          <p class="text-gray-800 font-bold text-xl">R$ 15.018,54</p>
+          <p class="text-red-500 text-xs mt-1"> 27,0% vs mês anterior</p>
+        </div>
+
+        <div class="card-metrica bg-white rounded-2xl p-5">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="icone-circulo icone-azul"><img src="grafico-invest.png"/></div>
+            <span class="text-gray-500 text-sm">Investimentos</span>
+          </div>
+          <p class="text-gray-800 font-bold text-xl">R$ 5.000,00</p>
+          <p class="text-blue-500 text-xs mt-1"> 0,5% vs mês anterior</p>
+        </div>
+
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+
+
+
+        <div class="bg-white rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-gray-800 font-semibold">Transações recentes</h2>
+            <button class="btn-ver-todas px-3 py-1.5 rounded-lg text-sm text-gray-600">
+              Ver todas 
+            </button>
+          </div>
+
+          <table class="w-full">
+            <tbody>
+              <tr class="linha-transacao">
+                <td class="py-3 pr-3">
+                  <div class="icone-circulo icone-verde text-sm"><img src="cifrao.png"/></div>
+                </td>
+                <td class="py-3 flex-1">
+                  <p class="text-sm font-semibold text-gray-800">Salário</p>
+                  <p class="text-xs text-gray-400">Receitas</p>
+                </td>
+                <td class="py-3 text-right">
+                  <p class="text-sm font-bold text-green-600">+ R$ 8.714,00</p>
+                  <p class="text-xs text-gray-400">Hoje</p>
+                </td>
+              </tr>
+              <tr class="linha-transacao">
+                <td class="py-3 pr-3">
+                  <div class="icone-circulo icone-vermelho text-sm"><img src="cruz-vermelha.png" /></div>
+                </td>
+                <td class="py-3">
+                  <p class="text-sm font-semibold text-gray-800">Saúde</p>
+                  <p class="text-xs text-gray-400">Remédios</p>
+                </td>
+                <td class="py-3 text-right">
+                  <p class="text-sm font-bold text-red-500">- R$ 714,00</p>
+                  <p class="text-xs text-gray-400">20 Abr</p>
+                </td>
+              </tr>
+              <tr class="linha-transacao">
+                <td class="py-3 pr-3">
+                  <div class="icone-circulo icone-azul text-sm"><img src="aviao.png"/></div>
+                </td>
+                <td class="py-3">
+                  <p class="text-sm font-semibold text-gray-800">Lazer</p>
+                  <p class="text-xs text-gray-400">Viagem</p>
+                </td>
+                <td class="py-3 text-right">
+                  <p class="text-sm font-bold text-red-500">- R$ 22.032,00</p>
+                  <p class="text-xs text-gray-400">20 Abr</p>
+                </td>
+              </tr>
+              <tr class="linha-transacao">
+                <td class="py-3 pr-3">
+                  <div class="icone-circulo icone-amarelo text-sm"><img src="alimentacao.png"/></div>
+                </td>
+                <td class="py-3">
+                  <p class="text-sm font-semibold text-gray-800">Alimentação</p>
+                  <p class="text-xs text-gray-400">Restaurante</p>
+                </td>
+                <td class="py-3 text-right">
+                  <p class="text-sm font-bold text-red-500">- R$ 3.614,00</p>
+                  <p class="text-xs text-gray-400">17 Abr</p>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3">
+                  <div class="icone-circulo icone-roxo text-sm"><img src="outros.png" /></div>
+                </td>
+                <td class="py-3">
+                  <p class="text-sm font-semibold text-gray-800">Outros</p>
+                  <p class="text-xs text-gray-400">Entretenimento</p>
+                </td>
+                <td class="py-3 text-right">
+                  <p class="text-sm font-bold text-red-500">- R$ 1.072,00</p>
+                  <p class="text-xs text-gray-400">12 Abr</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+
+
+
+           <div class="bg-white rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-gray-800 font-semibold">Gastos por categoria</h2>
+            <button class="btn-ver-todas px-3 py-1.5 rounded-lg text-sm text-gray-600">
+              Mês atual 
+            </button>
+          </div>
+          <img
+            src="./grafico-categorias.png"
+            alt="Gráfico de gastos por categoria"
+            class="w-full rounded-xl"
+            style="display:block;"
+          />
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+
+
+
+
+  <nav class="bottom-nav md:hidden fixed bottom-0 left-0 right-0 flex justify-around py-2 z-50">
+    <a href="#" class="nav-mobile ativo flex flex-col items-center gap-1 px-3 py-1">
+  <span class="text-xs">Início</span>
+</a>
+    <a href="#" class="nav-mobile flex flex-col items-center gap-1 px-3 py-1">
+      <span class="text-xs">Transações</span>
+    </a>
+    <a href="#" class="nav-mobile flex flex-col items-center gap-1 px-3 py-1">
+      <span class="text-xs">Investir</span>
+    </a>
+    <a href="#" class="nav-mobile flex flex-col items-center gap-1 px-3 py-1">
+      <span class="text-xs">Sugestões</span>
+    </a>
+    <a href="#" class="nav-mobile flex flex-col items-center gap-1 px-3 py-1">
+      <span class="text-xs">Amigo</span>
+    </a>
+  </nav>
+
+</body>
+</html>
